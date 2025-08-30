@@ -1,0 +1,769 @@
+{
+	"info": {
+		"_postman_id": "45520279-d0a79c78-bbdf-479a-9f15-48ea6c2c2673",
+		"name": "Gectaro_API",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+	},
+	"item": [
+		{
+			"name": "Список складов",
+			"id": "45520279-884baafd-3743-453c-8b4b-94465eab6e00",
+			"protocolProfileBehavior": {
+				"disableBodyPruning": true
+			},
+			"request": {
+				"auth": {
+					"type": "apikey",
+					"apikey": [
+						{
+							"key": "key",
+							"value": "FALp4VCJ8Z3xNhsgDqNBrhnAvrFVd6i1",
+							"type": "string"
+						},
+						{
+							"key": "value",
+							"value": "",
+							"type": "string"
+						},
+						{
+							"key": "in",
+							"value": "header",
+							"type": "string"
+						}
+					]
+				},
+				"method": "GET",
+				"header": [
+					{
+						"key": "accept",
+						"value": "*/*"
+					},
+					{
+						"key": "Authorization",
+						"value": "Bearer FALp4VCJ8Z3xNhsgDqNBrhnAvrFVd6i1"
+					}
+				],
+				"url": {
+					"raw": "https://api.gectaro.com/v1/companies/7323/stocks?filter%5Bproject_id%5D=1%2C3%2C2%20%D0%B8%D0%BB%D0%B8%202334",
+					"protocol": "https",
+					"host": [
+						"api",
+						"gectaro",
+						"com"
+					],
+					"path": [
+						"v1",
+						"companies",
+						"7323",
+						"stocks"
+					],
+					"query": [
+						{
+							"key": "filter%5Bproject_id%5D",
+							"value": "1%2C3%2C2%20%D0%B8%D0%BB%D0%B8%202334"
+						}
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Список складских операций по компании",
+			"id": "45520279-b50478ac-5f3c-4e63-a48a-d727c4c580c7",
+			"protocolProfileBehavior": {
+				"disableBodyPruning": true
+			},
+			"request": {
+				"auth": {
+					"type": "apikey",
+					"apikey": [
+						{
+							"key": "value",
+							"value": "FALp4VCJ8Z3xNhsgDqNBrhnAvrFVd6i1",
+							"type": "string"
+						},
+						{
+							"key": "key",
+							"value": "",
+							"type": "string"
+						}
+					]
+				},
+				"method": "GET",
+				"header": [
+					{
+						"key": "accept",
+						"value": "*/*"
+					},
+					{
+						"key": "Authorization",
+						"value": "Bearer FALp4VCJ8Z3xNhsgDqNBrhnAvrFVd6i1"
+					}
+				],
+				"url": {
+					"raw": "https://api.gectaro.com/v1/companies/7323/stock-operations",
+					"protocol": "https",
+					"host": [
+						"api",
+						"gectaro",
+						"com"
+					],
+					"path": [
+						"v1",
+						"companies",
+						"7323",
+						"stock-operations"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Список складских операций по проекту",
+			"id": "45520279-639dc1e6-ad9c-4fec-928b-bc7256c4923e",
+			"protocolProfileBehavior": {
+				"disableBodyPruning": true
+			},
+			"request": {
+				"auth": {
+					"type": "apikey",
+					"apikey": [
+						{
+							"key": "value",
+							"value": "FALp4VCJ8Z3xNhsgDqNBrhnAvrFVd6i1",
+							"type": "string"
+						},
+						{
+							"key": "key",
+							"value": "",
+							"type": "string"
+						}
+					]
+				},
+				"method": "GET",
+				"header": [
+					{
+						"key": "accept",
+						"value": "*/*"
+					},
+					{
+						"key": "Authorization",
+						"value": "Bearer FALp4VCJ8Z3xNhsgDqNBrhnAvrFVd6i1"
+					}
+				],
+				"url": {
+					"raw": "https://api.gectaro.com/v1/projects/124272/stock-operations",
+					"protocol": "https",
+					"host": [
+						"api",
+						"gectaro",
+						"com"
+					],
+					"path": [
+						"v1",
+						"projects",
+						"124272",
+						"stock-operations"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Создать новый склад",
+			"id": "45520279-c17e0f23-a338-456b-ae02-ac8a9e0a1b2b",
+			"protocolProfileBehavior": {
+				"disableBodyPruning": true
+			},
+			"request": {
+				"auth": {
+					"type": "noauth"
+				},
+				"method": "POST",
+				"header": [
+					{
+						"key": "accept",
+						"value": "*/*"
+					},
+					{
+						"key": "Authorization",
+						"value": "Bearer FALp4VCJ8Z3xNhsgDqNBrhnAvrFVd6i1"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"name\": \"Супер склад\", \"address\": \"не скажу\", \"projects\": [\r\n            124272\r\n    ]\r\n    \r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "https://api.gectaro.com/v1/companies/7323/stocks",
+					"protocol": "https",
+					"host": [
+						"api",
+						"gectaro",
+						"com"
+					],
+					"path": [
+						"v1",
+						"companies",
+						"7323",
+						"stocks"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Новая складская операция",
+			"event": [
+				{
+					"listen": "prerequest",
+					"script": {
+						"id": "c5e7439d-a95d-4e95-9642-a65109680b4d",
+						"exec": [
+							""
+						],
+						"type": "text/javascript",
+						"packages": {}
+					}
+				},
+				{
+					"listen": "test",
+					"script": {
+						"id": "eec451ec-1064-46ee-87fd-82cb187e745b",
+						"exec": [
+							"  \r",
+							""
+						],
+						"type": "text/javascript",
+						"packages": {}
+					}
+				}
+			],
+			"id": "45520279-8e62f55f-07e6-4aa1-8e72-788cb34177f6",
+			"protocolProfileBehavior": {
+				"disableBodyPruning": true
+			},
+			"request": {
+				"method": "POST",
+				"header": [
+					{
+						"key": "accept",
+						"value": "*/*"
+					},
+					{
+						"key": "Authorization",
+						"value": "Bearer FALp4VCJ8Z3xNhsgDqNBrhnAvrFVd6i1"
+					},
+					{
+						"key": "Content-Type",
+						"value": "application/json"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n    \"operation_date\": \"2025-08-26\",\n    \"type\": 1,\n    \"number\": 0,\n    \"stock_id\": 112311,\n    \"contractor_id\": null,\n    \"positions\": [\n        {\n      \"name\": \"ништяки\",\n\"price\": \"1000000\",\n\"stock_id\": 112311,\n\"type\": 2,\n\"unit_measure_id\": 124,\n\"volume\": 1\n        }\n    ]\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "https://api.gectaro.com/v1/companies/7323/stock-operations",
+					"protocol": "https",
+					"host": [
+						"api",
+						"gectaro",
+						"com"
+					],
+					"path": [
+						"v1",
+						"companies",
+						"7323",
+						"stock-operations"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Удалить операцию",
+			"id": "45520279-cf27c7b7-1905-47e3-8cbd-e1a3018ed140",
+			"protocolProfileBehavior": {
+				"disableBodyPruning": true
+			},
+			"request": {
+				"auth": {
+					"type": "apikey",
+					"apikey": [
+						{
+							"key": "value",
+							"value": "FALp4VCJ8Z3xNhsgDqNBrhnAvrFVd6i1",
+							"type": "string"
+						},
+						{
+							"key": "key",
+							"value": "",
+							"type": "string"
+						}
+					]
+				},
+				"method": "DELETE",
+				"header": [
+					{
+						"key": "accept",
+						"value": "*/*"
+					},
+					{
+						"key": "Authorization",
+						"value": "Bearer FALp4VCJ8Z3xNhsgDqNBrhnAvrFVd6i1"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "https://api.gectaro.com/v1/companies/7323/stock-operations/245275",
+					"protocol": "https",
+					"host": [
+						"api",
+						"gectaro",
+						"com"
+					],
+					"path": [
+						"v1",
+						"companies",
+						"7323",
+						"stock-operations",
+						"245275"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Изменить операцию",
+			"id": "45520279-2dea2db3-a423-4b57-8dff-ec413b321636",
+			"protocolProfileBehavior": {
+				"disableBodyPruning": true
+			},
+			"request": {
+				"method": "PUT",
+				"header": [
+					{
+						"key": "accept",
+						"value": "*/*"
+					},
+					{
+						"key": "Authorization",
+						"value": "Bearer FALp4VCJ8Z3xNhsgDqNBrhnAvrFVd6i1"
+					},
+					{
+						"key": "Content-Type",
+						"value": "application/json"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n  \"operation_date\": 1756166400,\n  \"type\": 2,\n  \"number\": 992,\n  \"stock_id\": 112040,\n  \"contractor_id\": 230283,\n  \"positions\": [\n    {\n      \"volume\": 1,\n      \"stock_operation_id\": 0,\n      \"stock_balance_id\": 0,\n      \"sum\": 100000\n    \n    }\n  ]\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "https://api.gectaro.com/v1/companies/7323/stock-operations/244813",
+					"protocol": "https",
+					"host": [
+						"api",
+						"gectaro",
+						"com"
+					],
+					"path": [
+						"v1",
+						"companies",
+						"7323",
+						"stock-operations",
+						"244813"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Изменить склад",
+			"id": "45520279-7db6d5e5-a557-44cb-a07a-246c9a8011bc",
+			"protocolProfileBehavior": {
+				"disableBodyPruning": true
+			},
+			"request": {
+				"method": "PUT",
+				"header": [
+					{
+						"key": "accept",
+						"value": "*/*"
+					},
+					{
+						"key": "Authorization",
+						"value": "Bearer FALp4VCJ8Z3xNhsgDqNBrhnAvrFVd6i1"
+					},
+					{
+						"key": "Content-Type",
+						"value": "application/x-www-form-urlencoded"
+					}
+				],
+				"body": {
+					"mode": "urlencoded",
+					"urlencoded": [
+						{
+							"type": "text",
+							"key": "projects",
+							"value": "124272"
+						},
+						{
+							"type": "text",
+							"key": "name",
+							"value": "crazy warehouse"
+						},
+						{
+							"type": "text",
+							"key": "address",
+							"value": "Мясниковой 6"
+						}
+					]
+				},
+				"url": {
+					"raw": "https://api.gectaro.com/v1/companies/7323/stocks/112311",
+					"protocol": "https",
+					"host": [
+						"api",
+						"gectaro",
+						"com"
+					],
+					"path": [
+						"v1",
+						"companies",
+						"7323",
+						"stocks",
+						"112311"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Статистика по складам",
+			"id": "45520279-96535f4c-ee5e-432a-8713-1d0e0dfabc00",
+			"protocolProfileBehavior": {
+				"disableBodyPruning": true
+			},
+			"request": {
+				"method": "GET",
+				"header": [
+					{
+						"key": "accept",
+						"value": "*/*"
+					},
+					{
+						"key": "Authorization",
+						"value": "Bearer FALp4VCJ8Z3xNhsgDqNBrhnAvrFVd6i1"
+					}
+				],
+				"url": {
+					"raw": "https://api.gectaro.com/v1/companies/7323/statistics/stocks",
+					"protocol": "https",
+					"host": [
+						"api",
+						"gectaro",
+						"com"
+					],
+					"path": [
+						"v1",
+						"companies",
+						"7323",
+						"statistics",
+						"stocks"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Список складов компании с данными по складским операциям",
+			"id": "45520279-6a46e529-deb6-4b52-b2f3-9b6c39f45097",
+			"protocolProfileBehavior": {
+				"disableBodyPruning": true
+			},
+			"request": {
+				"method": "GET",
+				"header": [
+					{
+						"key": "accept",
+						"value": "*/*"
+					},
+					{
+						"key": "Authorization",
+						"value": "Bearer FALp4VCJ8Z3xNhsgDqNBrhnAvrFVd6i1"
+					}
+				],
+				"url": {
+					"raw": "https://api.gectaro.com/v2/companies/7323/stocks/stock-operations/stocks",
+					"protocol": "https",
+					"host": [
+						"api",
+						"gectaro",
+						"com"
+					],
+					"path": [
+						"v2",
+						"companies",
+						"7323",
+						"stocks",
+						"stock-operations",
+						"stocks"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Список операций по стокам",
+			"id": "45520279-399d845b-34f1-43df-a5e4-bab5b00b5d8c",
+			"protocolProfileBehavior": {
+				"disableBodyPruning": true
+			},
+			"request": {
+				"method": "GET",
+				"header": [
+					{
+						"key": "accept",
+						"value": "*/*"
+					},
+					{
+						"key": "Authorization",
+						"value": "Bearer FALp4VCJ8Z3xNhsgDqNBrhnAvrFVd6i1"
+					}
+				],
+				"url": {
+					"raw": "https://api.gectaro.com/v2/companies/7323/stocks/stock-operations/resource-orders",
+					"protocol": "https",
+					"host": [
+						"api",
+						"gectaro",
+						"com"
+					],
+					"path": [
+						"v2",
+						"companies",
+						"7323",
+						"stocks",
+						"stock-operations",
+						"resource-orders"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Список операций по стокам заказа",
+			"id": "45520279-8a404530-e9bb-42c9-bc30-f2041ecbe231",
+			"protocolProfileBehavior": {
+				"disableBodyPruning": true
+			},
+			"request": {
+				"method": "GET",
+				"header": [
+					{
+						"key": "accept",
+						"value": "*/*"
+					},
+					{
+						"key": "Authorization",
+						"value": "Bearer FALp4VCJ8Z3xNhsgDqNBrhnAvrFVd6i1"
+					}
+				],
+				"url": {
+					"raw": "https://api.gectaro.com/v2/companies/7323/stocks/stock-operations/resource-orders/279922/resource-order-items",
+					"protocol": "https",
+					"host": [
+						"api",
+						"gectaro",
+						"com"
+					],
+					"path": [
+						"v2",
+						"companies",
+						"7323",
+						"stocks",
+						"stock-operations",
+						"resource-orders",
+						"279922",
+						"resource-order-items"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Список складов проекта с данными по складским операциям",
+			"id": "45520279-1382bc42-031b-4770-a200-80af862dc7de",
+			"protocolProfileBehavior": {
+				"disableBodyPruning": true
+			},
+			"request": {
+				"method": "GET",
+				"header": [
+					{
+						"key": "accept",
+						"value": "*/*"
+					},
+					{
+						"key": "Authorization",
+						"value": "Bearer FALp4VCJ8Z3xNhsgDqNBrhnAvrFVd6i1"
+					}
+				],
+				"url": {
+					"raw": "https://api.gectaro.com/v2/projects/124272/stocks/stock-operations/stocks",
+					"protocol": "https",
+					"host": [
+						"api",
+						"gectaro",
+						"com"
+					],
+					"path": [
+						"v2",
+						"projects",
+						"124272",
+						"stocks",
+						"stock-operations",
+						"stocks"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Удалить склад",
+			"id": "45520279-1e9f3197-81c4-4304-a6e1-c0f10177687c",
+			"protocolProfileBehavior": {
+				"disableBodyPruning": true
+			},
+			"request": {
+				"method": "DELETE",
+				"header": [
+					{
+						"key": "accept",
+						"value": "*/*"
+					},
+					{
+						"key": "Authorization",
+						"value": "Bearer FALp4VCJ8Z3xNhsgDqNBrhnAvrFVd6i1"
+					}
+				],
+				"url": {
+					"raw": "https://api.gectaro.com/v1/companies/7323/stocks/112437",
+					"protocol": "https",
+					"host": [
+						"api",
+						"gectaro",
+						"com"
+					],
+					"path": [
+						"v1",
+						"companies",
+						"7323",
+						"stocks",
+						"112437"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Создать операцию перемещения!",
+			"id": "45520279-a37e5d39-7c04-4219-948b-99796fc14895",
+			"protocolProfileBehavior": {
+				"disableBodyPruning": true
+			},
+			"request": {
+				"auth": {
+					"type": "apikey",
+					"apikey": [
+						{
+							"key": "value",
+							"value": "FALp4VCJ8Z3xNhsgDqNBrhnAvrFVd6i1",
+							"type": "string"
+						},
+						{
+							"key": "key",
+							"value": "",
+							"type": "string"
+						}
+					]
+				},
+				"method": "POST",
+				"header": [
+					{
+						"key": "accept",
+						"value": "*/*"
+					},
+					{
+						"key": "Content-Type",
+						"value": "application/json"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n    \"operation_date\": \"2025-08-27\",\n    \"stock_id\": 112311,\n    \"to_stock_id\": 112040,\n    \"operation_article_id\": 9,\n    \"positions\": [\n        {\n            \"stock_balance_id\": 423374,\n            \"volume\": 0.01\n        },\n        {\n            \"stock_balance_id\": 423373,\n            \"volume\": 1\n        },\n        {\n            \"stock_balance_id\": 422793,\n            \"volume\": 2\n        },\n        {\n            \"stock_balance_id\": 423372,\n            \"volume\": 2\n        },\n        {\n            \"stock_balance_id\": 423371,\n            \"volume\": 1\n        },\n        {\n            \"stock_balance_id\": 422627,\n            \"volume\": 1\n        },\n        {\n            \"stock_balance_id\": 422626,\n            \"volume\": 1\n        }\n    ]\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "https://api.gectaro.com/v1/projects/124272/stock-operations/transfer?expand=createdBy,stockOperationPositions,stockOperationPositions.unitMeasure,stock,resourceOrder.resourceOrderItems.resourceRequest,is_editable,transfer",
+					"protocol": "https",
+					"host": [
+						"api",
+						"gectaro",
+						"com"
+					],
+					"path": [
+						"v1",
+						"projects",
+						"124272",
+						"stock-operations",
+						"transfer"
+					],
+					"query": [
+						{
+							"key": "expand",
+							"value": "createdBy,stockOperationPositions,stockOperationPositions.unitMeasure,stock,resourceOrder.resourceOrderItems.resourceRequest,is_editable,transfer"
+						}
+					]
+				}
+			},
+			"response": []
+		}
+	],
+	"variable": [
+		{
+			"key": "baseURL",
+			"value": "https://app.gectaro.com",
+			"type": "default"
+		}
+	]
+}
