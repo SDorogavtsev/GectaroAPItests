@@ -435,29 +435,26 @@
 						{
 							"type": "text",
 							"key": "name",
-							"value": "crazy warehouse"
+							"value": " склад для UFO"
 						},
 						{
 							"type": "text",
 							"key": "address",
-							"value": "Мясниковой 6"
+							"value": "зона 51"
 						}
 					]
 				},
 				"url": {
-					"raw": "https://api.gectaro.com/v1/companies/7323/stocks/112311",
-					"protocol": "https",
+					"raw": "{{baseURL}}/v1/companies/7323/stocks/112040",
 					"host": [
-						"api",
-						"gectaro",
-						"com"
+						"{{baseURL}}"
 					],
 					"path": [
 						"v1",
 						"companies",
 						"7323",
 						"stocks",
-						"112311"
+						"112040"
 					]
 				}
 			},
